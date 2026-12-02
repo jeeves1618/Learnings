@@ -1,209 +1,514 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A five-star review of Pax: War and Peace in Rome's Golden Age by Tom Holland.">
-  <title>Pax: The People, Power and Contradictions of Rome's Golden Age</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <style>
-    :root {
-      --paper: #f5f0e6;
-      --paper-light: #fffdf8;
-      --ink: #29271f;
-      --muted: #777064;
-      --accent: #8a5638;
-      --accent-dark: #5c3928;
-      --rule: #ded4c3;
-    }
-    body {
-      background: var(--paper);
-      color: var(--ink);
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.78;
-      padding: 36px 14px;
-    }
-    .review-card {
-      max-width: 900px;
-      margin: 0 auto;
-      background: var(--paper-light);
-      border: 1px solid #e7dece;
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 14px 40px rgba(54, 42, 27, .10);
-    }
-    .hero {
-      color: #fffaf1;
-      text-align: center;
-      padding: 58px 42px 48px;
-      background: linear-gradient(135deg, #60402f 0%, #8a5638 55%, #b07a50 100%);
-    }
-    .eyebrow {
-      font: 600 .76rem/1.4 system-ui, sans-serif;
-      text-transform: uppercase;
-      letter-spacing: .19em;
-      opacity: .82;
-      margin-bottom: 18px;
-    }
-    h1 {
-      font-size: clamp(2.1rem, 5vw, 3.35rem);
-      line-height: 1.12;
-      font-weight: 500;
-      margin: 0 auto 16px;
-      max-width: 760px;
-    }
-    .subtitle {
-      font-size: 1.05rem;
-      opacity: .9;
-      font-style: italic;
-    }
-    .stars {
-      color: #f3d58c;
-      letter-spacing: .16em;
-      font: 1.35rem/1.2 system-ui, sans-serif;
-      margin-top: 22px;
-    }
-    .author {
-      margin-top: 8px;
-      font: 600 .96rem/1.5 system-ui, sans-serif;
-      letter-spacing: .04em;
-    }
-    .meta {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px 26px;
-      padding: 18px 28px;
-      border-bottom: 1px solid var(--rule);
-      color: var(--muted);
-      font: .82rem/1.5 system-ui, sans-serif;
-    }
-    .content {
-      padding: 42px 64px 48px;
-      font-size: 1.075rem;
-    }
-    .content p { margin-bottom: 1.25rem; }
-    .content em { color: var(--accent-dark); }
-    .section-label {
-      color: var(--accent);
-      font: 700 .76rem/1.4 system-ui, sans-serif;
-      letter-spacing: .15em;
-      text-transform: uppercase;
-      margin: 2.2rem 0 .8rem;
-    }
-    .pullquote {
-      margin: 2rem 0;
-      padding: 1.2rem 1.6rem;
-      border-left: 4px solid var(--accent);
-      background: #f7f1e7;
-      color: var(--accent-dark);
-      font-size: 1.28rem;
-      font-style: italic;
-      line-height: 1.55;
-    }
-    .examples {
-      padding-left: 1.25rem;
-      margin: .5rem 0 1.5rem;
-    }
-    .examples li { margin-bottom: .75rem; }
-    .verdict {
-      border-top: 1px solid var(--rule);
-      margin-top: 2.5rem;
-      padding-top: 1.7rem;
-    }
-    .verdict strong {
-      color: var(--accent-dark);
-      font-variant: small-caps;
-      letter-spacing: .06em;
-    }
-    .footer {
-      text-align: center;
-      color: var(--muted);
-      font: .78rem/1.5 system-ui, sans-serif;
-      padding: 20px;
-      border-top: 1px solid var(--rule);
-      background: #fbf8f1;
-    }
-    @media (max-width: 640px) {
-      body { padding: 12px 8px; }
-      .review-card { border-radius: 12px; }
-      .hero { padding: 42px 22px 36px; }
-      .content { padding: 30px 23px 36px; font-size: 1rem; }
-      .meta { padding: 15px 16px; gap: 7px 16px; }
-      .pullquote { padding: 1rem 1.1rem; font-size: 1.15rem; }
-    }
-    @media print {
-      body { background: white; padding: 0; }
-      .review-card { box-shadow: none; border: 0; max-width: none; }
-      .hero { background: #eee !important; color: #222 !important; }
-      .stars { color: #8a5638 !important; }
-    }
-  </style>
-</head>
-<body>
-  <main class="review-card">
-    <header class="hero">
-      <div class="eyebrow">A book review · Roman history</div>
-      <h1>Pax: The People, Power and Contradictions of Rome’s Golden Age</h1>
-      <div class="subtitle">War and Peace in Rome’s Golden Age</div>
-      <div class="stars" aria-label="Five out of five stars">★★★★★</div>
-      <div class="author">Tom Holland</div>
-    </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A five-star review of Pax: War and Peace in Rome's Golden Age by Tom Holland."
+    />
+    <title>Pax: War and Peace in Rome’s Golden Age</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --paper: #f5f0e6;
+        --paper-light: #fffdf8;
+        --ink: #29271f;
+        --muted: #777064;
+        --accent: #8a5638;
+        --accent-dark: #5c3928;
+        --rule: #ded4c3;
+      }
+      body {
+        background: var(--paper);
+        color: var(--ink);
+        font-family: Georgia, "Times New Roman", serif;
+        line-height: 1.78;
+        padding: 36px 14px;
+      }
+      .review-card {
+        max-width: 900px;
+        margin: 0 auto;
+        background: var(--paper-light);
+        border: 1px solid #e7dece;
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 14px 40px rgba(54, 42, 27, 0.1);
+      }
+      .hero {
+        color: #fffaf1;
+        text-align: center;
+        padding: 58px 42px 48px;
+        background: linear-gradient(
+          135deg,
+          #60402f 0%,
+          #8a5638 55%,
+          #b07a50 100%
+        );
+      }
+      .eyebrow {
+        font:
+          600 0.76rem/1.4 system-ui,
+          sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 0.19em;
+        opacity: 0.82;
+        margin-bottom: 18px;
+      }
+      h1 {
+        font-size: clamp(2.1rem, 5vw, 3.35rem);
+        line-height: 1.12;
+        font-weight: 500;
+        margin: 0 auto 16px;
+        max-width: 760px;
+      }
+      .subtitle {
+        font-size: 1.05rem;
+        opacity: 0.9;
+        font-style: italic;
+      }
+      .stars {
+        color: #f3d58c;
+        letter-spacing: 0.16em;
+        font:
+          1.35rem/1.2 system-ui,
+          sans-serif;
+        margin-top: 22px;
+      }
+      .author {
+        margin-top: 8px;
+        font:
+          600 0.96rem/1.5 system-ui,
+          sans-serif;
+        letter-spacing: 0.04em;
+      }
+      .meta {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 26px;
+        padding: 18px 28px;
+        border-bottom: 1px solid var(--rule);
+        color: var(--muted);
+        font:
+          0.82rem/1.5 system-ui,
+          sans-serif;
+      }
+      .content {
+        padding: 42px 64px 48px;
+        font-size: 1.075rem;
+      }
+      .content p {
+        margin-bottom: 1.25rem;
+      }
+      .content em {
+        color: var(--accent-dark);
+      }
+      .section-label {
+        color: var(--accent);
+        font:
+          700 0.76rem/1.4 system-ui,
+          sans-serif;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        margin: 2.2rem 0 0.8rem;
+      }
+      .pullquote {
+        margin: 2rem 0;
+        padding: 1.2rem 1.6rem;
+        border-left: 4px solid var(--accent);
+        background: #f7f1e7;
+        color: var(--accent-dark);
+        font-size: 1.28rem;
+        font-style: italic;
+        line-height: 1.55;
+      }
+      .examples {
+        padding-left: 1.25rem;
+        margin: 0.5rem 0 1.5rem;
+      }
+      .examples li {
+        margin-bottom: 0.75rem;
+      }
+      .verdict {
+        border-top: 1px solid var(--rule);
+        margin-top: 2.5rem;
+        padding-top: 1.7rem;
+      }
+      .verdict strong {
+        color: var(--accent-dark);
+        font-variant: small-caps;
+        letter-spacing: 0.06em;
+      }
+      .footer {
+        text-align: center;
+        color: var(--muted);
+        font:
+          0.78rem/1.5 system-ui,
+          sans-serif;
+        padding: 20px;
+        border-top: 1px solid var(--rule);
+        background: #fbf8f1;
+      }
+      @media (max-width: 640px) {
+        body {
+          padding: 12px 8px;
+        }
+        .review-card {
+          border-radius: 12px;
+        }
+        .hero {
+          padding: 42px 22px 36px;
+        }
+        .content {
+          padding: 30px 23px 36px;
+          font-size: 1rem;
+        }
+        .meta {
+          padding: 15px 16px;
+          gap: 7px 16px;
+        }
+        .pullquote {
+          padding: 1rem 1.1rem;
+          font-size: 1.15rem;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          padding: 0;
+        }
+        .review-card {
+          box-shadow: none;
+          border: 0;
+          max-width: none;
+        }
+        .hero {
+          background: #eee !important;
+          color: #222 !important;
+        }
+        .stars {
+          color: #8a5638 !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="review-card">
+      <header class="hero">
+        <div class="eyebrow">A book review · Roman history</div>
+        <h1>Pax: War and Peace in Rome’s Golden Age</h1>
+        <div class="subtitle">A history of Rome’s imperial golden age</div>
+        <div class="stars" aria-label="Five out of five stars">★★★★★</div>
+        <div class="author">Tom Holland</div>
+      </header>
 
-    <div class="meta">
-      <span>★★★★★ Five-star review</span>
-      <span>History · Ancient Rome</span>
-      <span>Roman Empire</span>
-    </div>
-
-    <article class="content">
-      <p>Ancient Rome is generally divided into three major phases: the Kingdom (753–509 BC), the Republic (509–27 BC), and the Empire (27 BC–AD 476). The early Empire, particularly the period from 27 BC to AD 180, is widely considered Rome’s most peaceful and prosperous era, commonly known as <em>Pax Romana</em>.</p>
-
-      <p>While the Republic might sound more appealing to modern ears, its history was marked by almost constant military expansion and severe internal turmoil as Rome transformed itself into a Mediterranean superpower. The Empire, by contrast, brought a remarkable degree of stability and prosperity. Tom Holland’s <em>Pax</em> explores much of this period, taking us through the people, politics and events that shaped Rome during its golden age.</p>
-
-      <p>Although Pax Romana begins with Augustus Caesar, Holland skips the reigns of Augustus, Tiberius, Caligula and Claudius. Instead, he opens with the funeral of Poppaea Sabina, Nero’s second wife, who had previously been married to Otho, the future emperor.</p>
-
-      <p>From this rather unusual starting point, Holland takes us into the disturbing aftermath of Poppaea’s death in AD 65. Nero’s subsequent relationship with a young freedman named Sporus is particularly unsettling. In AD 67, Nero had Sporus castrated and married him. According to Cassius Dio, Sporus bore an uncanny resemblance to Poppaea, and Nero even called him by his dead wife’s name.</p>
-
-      <p>Through episodes like this, Holland takes us into the dark manoeuvres, excesses and eccentricities of Nero and other Roman emperors. The narrative then moves to the Year of the Four Emperors, when the very foundations of Pax Romana were shaken. One of the book’s recurring observations is that the Romans were willing to tolerate considerable excesses from their emperors because they believed monarchy was preferable to anarchy. Holland also shows, without becoming unnecessarily academic, how conscious rulers were of the need to secure the consent of those they governed. Even absolute power had to reckon with the people it ruled.</p>
-
-      <p>The book also introduces us to some of the great Roman thinkers and historians, including Pliny the Elder, Pliny the Younger, Tacitus and Dio. Through their lives and writings, we get a remarkably detailed picture of Roman society, its beliefs, superstitions, institutions and everyday workings.</p>
-
-      <p>One particularly interesting aspect is the place of slavery in Roman society. Slavery was the backbone of the Roman economy, yet enslaved people could be freed, and both they and their descendants could rise surprisingly high in society. Children born after a parent had been freed were full, freeborn Roman citizens, without any legal stigma attached to their ancestry. Some descendants of formerly enslaved people even became senators, generals and emperors. Emperor Pertinax, for instance, was the son of a freedman.</p>
-
-      <p>This is a fascinating, if uncomfortable, dimension of Roman imperial rule. The subjects of Roman conquests had something to aspire to: integration into Roman society and, potentially, a place among its ruling class. This is quite different from the approach of modern imperial powers. The United States, for instance, borrows heavily from Roman symbolism and institutions, from the eagle to the Senate and the Capitol, but its military interventions in other countries have often involved using local populations to overthrow regimes without offering them anything approaching equal membership in the American political community. The contrast is worth thinking about.</p>
-
-      <p>Holland’s treatment of the catastrophic eruption of Mount Vesuvius, which buried the Roman cities of Pompeii and Herculaneum, is another highlight. He brings the event and its human consequences vividly to life. The narrative subsequently moves through the more stable reigns of emperors such as Vespasian, Titus and Trajan, before ending with Hadrian.</p>
-
-      <p>Hadrian’s travels across the vast Roman Empire and his relationship with Antinous, a beautiful young man of humble birth who became his lover, make for a particularly intriguing conclusion. The mysterious circumstances surrounding Antinous’s death add another layer of fascination to the story.</p>
-
-      <p>What I particularly enjoyed about <em>Pax</em> is the way Holland builds the history of an empire around interesting people and intriguing events. Rather than simply presenting a chronological account of emperors, wars and conquests, he uses individual lives and episodes to help us understand Roman society, its bureaucracy, colonies, superstitions, politics and social structures. History becomes much more engaging when it is told this way.</p>
-
-      <div class="section-label">A caveat about the language</div>
-      <p>Tom Holland’s writing is beautiful, but at times unnecessarily demanding. He has an impressive vocabulary and a fondness for expressions that are rarely used in contemporary English. Consider these examples:</p>
-
-      <ul class="examples">
-        <li>Instead of saying, “Vitellius had badly failed to appease the spirits of the dead”, Holland writes, “Vitellius had signally failed to propitiate the shades of the dead.”</li>
-        <li>Instead of saying, “Nothing Otho did in life became him quite like the way he died”, he writes, “Nothing in Otho’s life became him like the leaving of it.”</li>
-        <li>Instead of saying, “What was good for the Roman people was also good for the Gauls”, he writes, “Redounding to the benefits of the Roman people, it had all been for the good of the Gauls as well.”</li>
-      </ul>
-
-      <p>Words such as <em>propitiate</em>, <em>signally</em> and <em>redound</em> appear throughout the book. When I looked up the usage of <em>redound</em>, my internet searches seemed to take me straight to Thomas Jefferson and archived magazines from a century ago!</p>
-
-      <p>I appreciate beautiful prose, and Holland certainly delivers that. But occasionally, I wished he would choose a simpler expression without compromising the quality of his writing. A history book covering such a fascinating period deserves to be accessible to a wider readership.</p>
-
-      <div class="section-label">A practical buying tip for readers in India</div>
-      <p>Two paperback editions appear to be available. Look for the edition with ISBN <strong>978-140870700</strong> and dimensions of <strong>15.2 × 3.6 × 22.8 cm</strong>. It has larger print and excellent paper quality. It makes for a much more comfortable reading experience.</p>
-
-      <div class="pullquote">“Even absolute power had to reckon with the people it ruled.”</div>
-
-      <div class="verdict">
-        <p><strong>The verdict</strong></p>
-        <p>Despite my reservations about the language, this is an excellent book. It brings an extraordinary period of human history alive through its people, politics, ambitions and contradictions. Five stars.</p>
+      <div class="meta">
+        <span>★★★★★ Five-star review</span>
+        <span>History · Ancient Rome</span>
+        <span>Roman Empire</span>
       </div>
-    </article>
 
-    <footer class="footer">A personal reading note · Pax by Tom Holland</footer>
-  </main>
-</body>
+      <article class="content">
+        <p>
+          Ancient Rome, that endlessly fascinating experiment in power, ambition
+          and human folly, is conventionally divided into three great periods:
+          the Kingdom (753–509 B.C.), the Republic (509–27 B.C.) and the Empire
+          (27 B.C.–A.D. 476). Of these, the early Empire, particularly the years
+          between 27 B.C. and A.D. 180, is generally regarded as Rome's golden
+          age. It was a period of relative peace, considerable prosperity and
+          remarkable territorial consolidation, subsequently immortalised as the
+          <em>Pax Romana</em>.
+        </p>
+
+        <p>
+          The Republic, with its senators, political rivalries and republican
+          ideals, might seem the more congenial arrangement to modern
+          sensibilities. Its actual history, however, was anything but tranquil.
+          Rome spent much of this period fighting wars, acquiring territories
+          and, with increasing enthusiasm, fighting among its own citizens. By
+          the time the Republic gave way to the Empire, Rome had become the
+          dominant power in the Mediterranean, though at the cost of
+          considerable bloodshed and political instability. Imperial rule, for
+          all its obvious disadvantages, brought a measure of order and
+          prosperity that the Republic had struggled to sustain.
+        </p>
+
+        <p>
+          It is this extraordinary period that Tom Holland explores in
+          <em>Pax</em>, a history of Rome's imperial golden age, told through
+          the personalities, intrigues and events that gave it shape.
+        </p>
+
+        <p>
+          There is something rather unexpected about Holland's choice of
+          opening. Although the book ostensibly begins with Augustus Caesar, he
+          dispatches the reigns of Augustus, Tiberius, Caligula and Claudius
+          without much ceremony. Instead, he begins with the funeral of Poppaea
+          Sabina, Nero's second wife, who had previously been married to Otho, a
+          man destined himself to become emperor.
+        </p>
+
+        <p>
+          It is an arresting entrance into the world of imperial Rome, and not
+          an especially reassuring one.
+        </p>
+
+        <p>
+          Poppaea's death in A.D. 65 provides the starting point for a
+          succession of episodes that reveal the more disturbing dimensions of
+          Nero's character. Particularly unsettling is his subsequent
+          relationship with Sporus, a young freedman whom Nero had castrated in
+          A.D. 67 and then married. According to Cassius Dio, Sporus bore an
+          uncanny resemblance to Poppaea, and Nero apparently insisted on
+          addressing him by the name of his dead wife. One suspects that even
+          the most imaginative contemporary novelist would hesitate to invent
+          such a plot.
+        </p>
+
+        <p>
+          Episodes of this kind are characteristic of Holland's approach. He
+          takes us into the private chambers as readily as the public
+          institutions of imperial power, exposing the vanity, cruelty, sexual
+          eccentricities and political calculations of Rome's rulers. The result
+          is a history in which the grand architecture of empire is never far
+          removed from the rather peculiar behaviour of the people inhabiting
+          its palaces.
+        </p>
+
+        <p>
+          The narrative proceeds to the Year of the Four Emperors, A.D. 69, when
+          the political foundations of the <em>Pax Romana</em> were shaken by
+          civil war and a succession of competing claimants to the imperial
+          throne. One of Holland's more interesting observations is that the
+          Romans were prepared to tolerate a surprising degree of imperial
+          excess, provided the alternative was not anarchy. Monarchy, however
+          disagreeable its occupant, was preferable to the prospect of another
+          round of civil conflict.
+        </p>
+
+        <p>
+          There is a political lesson here that has lost none of its relevance.
+          Holland is particularly good at showing that even rulers who possessed
+          apparently absolute authority were obliged to concern themselves with
+          the consent of those they governed. An emperor might command armies,
+          dispose of fortunes and determine the fate of individuals, but he
+          could not entirely disregard public opinion, the army's loyalty or the
+          goodwill of the political establishment. Power, it turns out, is
+          rarely quite as absolute as it imagines itself to be.
+        </p>
+
+        <p>
+          Holland also introduces us to a remarkable cast of Roman and Greek
+          writers and intellectuals, among them Pliny the Elder, Pliny the
+          Younger, Tacitus and Cassius Dio. Their lives and writings provide
+          much of the material through which we come to understand Roman
+          society. We encounter its religious beliefs, superstitions,
+          administrative arrangements, social conventions and everyday
+          preoccupations. These writers are not merely historical witnesses;
+          they become characters in Holland's larger account, helping us see an
+          empire through the eyes of those who lived within it.
+        </p>
+
+        <p>
+          One of the more illuminating aspects of the book is its treatment of
+          slavery. It is difficult to discuss Roman prosperity without
+          acknowledging that the imperial economy rested substantially on the
+          labour of enslaved people. Yet Roman slavery, while undeniably brutal
+          and deeply unequal, had certain features that distinguish it from some
+          of the systems of slavery and racial exclusion that emerged in later
+          centuries.
+        </p>
+
+        <p>
+          Enslaved people could be manumitted, and the social advancement of
+          freedmen and their descendants could be quite extraordinary. Children
+          born after a parent had obtained freedom were themselves freeborn
+          Roman citizens, with no automatic legal disability arising from their
+          parent's former status. In time, descendants of formerly enslaved
+          families could enter the highest ranks of Roman society, becoming
+          senators, generals and even emperors. Pertinax, who briefly occupied
+          the imperial throne, was the son of a freedman.
+        </p>
+
+        <p>
+          This is a fascinating, if morally uncomfortable, feature of Roman
+          imperial society. The conquered peoples of the empire were not
+          necessarily condemned to remain permanently outside the political and
+          social order of their conquerors. Integration, citizenship and, in
+          exceptional circumstances, access to the ruling class were
+          possibilities. The empire could be extraordinarily violent in its
+          acquisition of territory, but it also possessed a capacity for
+          incorporating outsiders into its institutions.
+        </p>
+
+        <p>
+          The contrast with modern imperial powers is worth considering. The
+          United States, for instance, has borrowed generously from Roman
+          political imagery and architecture. Its eagle, Senate and Capitol all
+          testify to the enduring attraction of the Roman inheritance. Yet
+          American military interventions abroad have often involved helping
+          local populations overthrow existing regimes without offering them
+          anything approaching equal membership in the American political
+          community. The comparison is not exact, of course, but it raises an
+          interesting question about the difference between an empire that
+          incorporates its subjects and one that exercises power over them while
+          keeping them at arm's length.
+        </p>
+
+        <p>
+          Holland is equally effective when he turns to one of antiquity's most
+          famous natural disasters: the eruption of Mount Vesuvius, which buried
+          Pompeii and Herculaneum in A.D. 79. Rather than treating the
+          catastrophe as a spectacular geological event, he restores its human
+          dimension, bringing to life the people whose ordinary routines were
+          abruptly interrupted by an extraordinary disaster. It is a reminder
+          that history's most memorable events were, for those caught up in
+          them, simply the unexpected end of an otherwise unremarkable day.
+        </p>
+
+        <p>
+          From Vesuvius, the narrative moves through the comparatively stable
+          reigns of Vespasian, Titus and Trajan, before arriving at Hadrian,
+          with whom Holland brings his story to a close.
+        </p>
+
+        <p>
+          Hadrian makes for an especially intriguing final act. His journeys
+          across the enormous territories of the empire reveal a ruler
+          fascinated by the diversity of the world he governed. Equally
+          compelling is his relationship with Antinous, a beautiful young man of
+          humble origins who became the emperor's lover. The mysterious
+          circumstances surrounding Antinous's death, and the extraordinary
+          response it provoked in Hadrian, provide an appropriately enigmatic
+          conclusion to a book populated by people whose private lives were
+          often as consequential as their public achievements.
+        </p>
+
+        <p>
+          What I particularly enjoyed about <em>Pax</em> is Holland's ability to
+          make the history of an empire feel like the history of people. He does
+          not simply march us through a succession of emperors, battles,
+          territorial acquisitions and political settlements. Instead, he builds
+          his account around individual lives and revealing episodes, using them
+          to illuminate the bureaucracy, colonies, social hierarchies, religious
+          anxieties and political arrangements of the Roman world.
+        </p>
+
+        <p>
+          It is an approach that makes history considerably more engaging.
+          Institutions can be abstract, and the names and dates of successive
+          emperors can become difficult to distinguish. But a castrated freedman
+          mistaken for a dead empress, a freedman's son ascending the imperial
+          throne, or an emperor travelling the empire with his young lover are
+          details that tend to stay with one. Through such stories, a distant
+          civilisation acquires something resembling a human face.
+        </p>
+
+        <div class="section-label">A caveat about the language</div>
+
+        <p>
+          Holland writes beautifully. Indeed, he writes so beautifully that he
+          occasionally seems unwilling to allow a perfectly serviceable sentence
+          to remain perfectly serviceable. His vocabulary is formidable, and his
+          affection for expressions that have largely retired from everyday
+          English is unmistakable. The result is prose that can sometimes feel
+          more demanding than its subject requires.
+        </p>
+
+        <p>Consider a few examples.</p>
+
+        <p>
+          Where a more straightforward writer might say, "Vitellius had badly
+          failed to appease the spirits of the dead", Holland writes, "Vitellius
+          had signally failed to propitiate the shades of the dead."
+        </p>
+
+        <p>
+          Where one might write, Nothing Otho did in life suited him better than
+          the way he died.", Holland offers, "Nothing in Otho's life became him
+          like the leaving of it."
+        </p>
+
+        <p>
+          And where the simple observation that "What was good for the Roman
+          people was also good for the Gauls" might suffice, Holland writes,
+          "Redounding to the benefits of the Roman people, it had all been for
+          the good of the Gauls as well."
+        </p>
+
+        <p>
+          There is nothing technically wrong with any of these formulations.
+          Indeed, the second has a certain literary elegance. But words such as
+          <em>propitiate</em>, <em>signally</em> and <em>redound</em> appear
+          often enough to make one wonder whether Holland occasionally mistakes
+          accessibility for a lesser literary virtue.
+        </p>
+
+        <p>
+          When I looked up the usage of <em>redound</em>, my internet searches
+          seemed to transport me directly into the correspondence of Thomas
+          Jefferson and the digitised archives of magazines published a century
+          ago. This was not quite the linguistic company I had expected to keep
+          while reading a history of imperial Rome.
+        </p>
+
+        <p>
+          I have nothing against an expansive vocabulary, and I certainly have
+          no desire to see good prose reduced to the vocabulary of a newspaper
+          headline. Holland's writing has an elegance and precision that are
+          increasingly rare. But there are occasions when a simpler word would
+          have served just as well, without diminishing either the meaning or
+          the music of the sentence. A book dealing with such a fascinating
+          period of human history deserves to be read by as wide an audience as
+          possible, and its prose need not occasionally become an obstacle to
+          its own pleasures.
+        </p>
+
+        <div class="section-label">
+          A practical buying tip for readers in India
+        </div>
+
+        <p>
+          A small practical note for readers in India: two paperback editions of
+          the book appear to be available. I would recommend looking for the
+          edition bearing ISBN 978-140870700, with dimensions of 15.2 × 3.6 ×
+          22.8 cm. It has larger print and excellent paper quality, making for a
+          considerably more comfortable reading experience.
+        </p>
+
+        <div class="verdict">
+          <p><strong>The verdict</strong></p>
+          <p>
+            These linguistic reservations notwithstanding, <em>Pax</em> is an
+            excellent book. Holland has the rare ability to make an ancient
+            civilisation feel immediate without sacrificing historical depth.
+            His Rome is not merely a succession of emperors and conquests, but a
+            world of extraordinary ambition, political calculation, social
+            mobility, institutional ingenuity and deeply human absurdity.
+          </p>
+          <p>
+            The <em>Pax Romana</em> may have been remembered as an age of peace,
+            but Holland reminds us that peace in imperial Rome was a rather
+            complicated achievement. Behind the stability lay violence; behind
+            the grandeur, insecurity; and behind the authority of emperors, an
+            endless preoccupation with keeping the people, the army and the
+            political establishment on their side.
+          </p>
+          <p>
+            It is a remarkable portrait of an empire at the height of its power,
+            and of the people who made that power possible.
+          </p>
+          <p><strong>Five stars.</strong></p>
+        </div>
+      </article>
+
+      <footer class="footer">
+        A personal reading note · Pax by Tom Holland
+      </footer>
+    </main>
+  </body>
 </html>
