@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A five-star review of NeuroTribes by Steve Silberman — a history of autism, neurodiversity, and society's response to minds that do not conform.">
+  <title>NeuroTribes — Steve Silberman | Book Review</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f5f0e7;
+      --paper-deep: #eae1d3;
+      --ink: #282720;
+      --muted: #716d63;
+      --accent: #8b4b35;
+      --accent-dark: #633322;
+      --rule: #d8cdbd;
+      --card: rgba(255, 253, 248, .78);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 12% 0%, rgba(255,255,255,.72), transparent 38rem),
+        var(--paper);
+      font-family: "Libre Baskerville", Georgia, serif;
+      line-height: 1.88;
+      font-size: 16px;
+    }
+    .topline {
+      height: 7px;
+      background: linear-gradient(90deg, var(--accent-dark), #b47755, #d1aa83);
+    }
+    .page-shell { max-width: 900px; }
+    .hero {
+      padding: clamp(3.2rem, 8vw, 6.2rem) clamp(1.25rem, 5vw, 4rem) 2.6rem;
+      text-align: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .eyebrow, .meta, .section-label, .footer, .rating-label {
+      font-family: "DM Sans", sans-serif;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-size: .72rem;
+      font-weight: 700;
+      margin-bottom: 1.35rem;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 6vw, 4.55rem);
+      line-height: 1.12;
+      letter-spacing: -.055em;
+      margin: 0 auto 1rem;
+      max-width: 760px;
+      font-weight: 700;
+    }
+    .subtitle {
+      font-family: "DM Sans", sans-serif;
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.6rem;
+    }
+    .stars {
+      color: var(--accent);
+      font-family: "DM Sans", sans-serif;
+      font-size: 1.35rem;
+      letter-spacing: .18em;
+      margin: .65rem 0 .25rem;
+    }
+    .rating-label { color: var(--muted); font-size: .65rem; font-weight: 700; }
+    .meta-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: .55rem 1.5rem;
+      margin-top: 1.65rem;
+      color: var(--muted);
+      font: 500 .78rem "DM Sans", sans-serif;
+    }
+    .meta-row span + span::before {
+      content: "•";
+      color: #b28a70;
+      margin-right: 1.5rem;
+    }
+    main { padding: 2.7rem clamp(1.25rem, 5vw, 4rem) 4rem; }
+    .standfirst {
+      font-size: 1.16rem;
+      line-height: 1.85;
+      color: #403b32;
+      margin: 0 auto 2.5rem;
+      max-width: 720px;
+    }
+    .pullquote {
+      margin: 2.8rem 0;
+      padding: 1.5rem 1.8rem 1.55rem;
+      border-left: 4px solid var(--accent);
+      background: var(--card);
+      box-shadow: 0 8px 28px rgba(66, 48, 29, .045);
+      color: var(--accent-dark);
+      font-size: 1.25rem;
+      line-height: 1.65;
+    }
+    .pullquote small {
+      display: block;
+      margin-top: .8rem;
+      color: var(--muted);
+      font: 600 .68rem "DM Sans", sans-serif;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .review-copy { max-width: 720px; margin: 0 auto; }
+    .review-copy p { margin: 0 0 1.45rem; }
+    .review-copy em { color: #493d31; }
+    .verdict {
+      max-width: 720px;
+      margin: 3rem auto 0;
+      padding: 1.7rem 1.8rem;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      text-align: center;
+    }
+    .verdict .section-label {
+      color: var(--accent);
+      font-size: .67rem;
+      font-weight: 700;
+      margin-bottom: .85rem;
+    }
+    .verdict p { font-size: 1.08rem; margin: 0; }
+    footer {
+      padding: 1.5rem 1rem 2.3rem;
+      text-align: center;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+    }
+    .footer { font-size: .62rem; }
+    @media (max-width: 575.98px) {
+      body { font-size: 15px; line-height: 1.82; }
+      .hero { padding-top: 3.3rem; }
+      .meta-row { gap: .45rem .8rem; }
+      .meta-row span + span::before { margin-right: .8rem; }
+      .pullquote { padding: 1.2rem 1.25rem; font-size: 1.1rem; }
+    }
+    @media print {
+      @page { margin: 18mm; }
+      body { background: #fff; color: #111; font-size: 11pt; }
+      .topline { height: 3px; }
+      .hero { padding: 1.2rem 0 1.4rem; }
+      main { padding: 1.4rem 0; }
+      .pullquote { box-shadow: none; background: #f7f4ef; }
+      footer { padding-bottom: 0; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <div class="container page-shell px-0">
+    <header class="hero">
+      <div class="eyebrow">A book review</div>
+      <h1>NeuroTribes</h1>
+      <div class="subtitle">The Legacy of Autism and the Future of Neurodiversity</div>
+      <div class="stars" aria-label="Five out of five stars">★★★★★</div>
+      <div class="rating-label">Five-star review</div>
+      <div class="meta-row">
+        <span>Steve Silberman</span>
+        <span>History · Science · Society</span>
+      </div>
+    </header>
+
+    <main>
+      <p class="standfirst">There are books that introduce you to a subject, and then there are books that make you reconsider the assumptions with which you have approached it. Steve Silberman's <em>NeuroTribes</em> belongs firmly in the latter category. It is ostensibly a history of autism, but its real subject is something considerably larger: society's persistent inability to accommodate minds that do not conform to its expectations.</p>
+
+      <article class="review-copy">
+        <p>Silberman begins, rather wonderfully, with Henry Cavendish, the eighteenth-century English scientist whose contributions to chemistry and physics were extraordinary, even by the standards of his time. Cavendish was also an extraordinary eccentric. His peculiar routines, social withdrawal, discomfort with human interaction and almost obsessive dedication to scientific pursuits make for a fascinating portrait. Silberman gently suggests that Cavendish might have been autistic, inviting us to reconsider the lives of historical figures through a neurological lens that was unavailable to their contemporaries.</p>
+
+        <p>He follows this with Paul Dirac, another brilliant mind whose relationship with ordinary social conventions was, to put it mildly, unconventional. These opening portraits establish an important proposition: autism did not suddenly appear when medicine found a name for it. It has always been part of the human experience. What has changed is our vocabulary, our understanding and, not always for the better, our response to it.</p>
+
+        <p>The book then shifts from historical curiosity to the deeply personal experience of a modern family raising an autistic child. The account is poignant precisely because it brings the discussion down from the intellectual heights of Cavendish and Dirac to the everyday realities of parenting, uncertainty, social judgment and the struggle to find appropriate support. It is a reminder that behind every clinical description is a family trying to make sense of a world that often seems determined to make things harder.</p>
+
+        <p>From here, Silberman takes us into one of the darkest chapters of twentieth-century history.</p>
+
+        <p>The Austrian physician Hans Asperger, who studied children with neurological differences, becomes a central character. His work took place under Nazi Germany, where the state's obsession with racial and biological purity turned differences in human behaviour into grounds for persecution and extermination. Children deemed incapable of contributing to the imagined ideal society were murdered under the euphemism of euthanasia.</p>
+
+        <p>Silberman makes an especially important point here: eugenics was not some uniquely Nazi invention. The Nazis took an existing body of respectable scientific and political thought and carried it to its most monstrous conclusion. Its intellectual foundations were present in supposedly civilised societies on both sides of the Atlantic.</p>
+
+        <p>One particularly unsettling episode concerns the Second International Eugenics Congress, held in September 1921 at the American Museum of Natural History in New York, under the chairmanship of Henry Fairfield Osborn. The congress advocated policies that encouraged reproduction among those considered genetically desirable while discouraging or preventing it among those labelled unfit. It is difficult to read about such proceedings without recognising how easily prejudice acquires the vocabulary and institutional respectability of science.</p>
+
+        <p>The book also examines Asperger's complicated relationship with the Nazi regime and the work of Dr. Erwin Jekelius, whose involvement in the child euthanasia programme reveals the horrifying consequences of reducing human worth to a medical or ideological classification. Silberman presents a nuanced account of Asperger, examining his accommodation with the regime alongside his attempts to understand and protect certain children. The historical record is complicated, and that complexity makes the narrative all the more compelling.</p>
+
+        <p>The world, it seems, was a much crueller place when the medical profession believed it had the authority to decide which kinds of human beings deserved to exist.</p>
+
+        <p>One of the more infuriating episodes in the book concerns the theories of supposedly qualified medical experts who attributed autism to emotionally distant or dysfunctional mothers. The notorious notion of the 'refrigerator mother' turned a neurological condition into an indictment of parenting. Families already struggling to understand their children were made to feel responsible for their difficulties, often with devastating consequences.</p>
+
+        <p>It is worth remembering this history whenever an authority figure confidently attributes a child's behavioral differences to some fashionable environmental explanation without adequate evidence. The language may be less sinister today, but the underlying problem remains: the temptation to replace scientific uncertainty with convenient parental blame. Think twice the next time a pediatrician offers an overly confident explanation involving screen time.</p>
+
+        <p>Another fascinating figure is Leo Kanner, the Jewish-American psychiatrist who emigrated to the United States and became one of the first physicians to describe autism as a distinct condition. Kanner and Asperger independently documented children with autistic traits, although their approaches and definitions differed considerably. Kanner's narrower conception of autism would have a profound influence on how the condition was understood, diagnosed and treated for decades.</p>
+
+        <p>Silberman does an excellent job of explaining how these early definitions shaped the medical establishment's understanding of autism, and how much was excluded by the insistence on fitting a remarkably diverse population into a narrow diagnostic category.</p>
+
+        <p>The narrative then introduces Bernard Rimland, the American research psychologist and autism advocate who helped challenge the prevailing psychological explanations and shift attention towards biological and neurological factors. His work was instrumental in moving the conversation away from parental blame. The book also explores how popular culture contributed to changing public perceptions, particularly through <em>Rain Man</em>. Silberman's account of the making of the film and its cultural influence is fascinating. It illustrates how a single cinematic portrayal could bring an unfamiliar condition into mainstream consciousness, even if the public understanding it created remained incomplete.</p>
+
+        <p>The latter half of <em>NeuroTribes</em> is perhaps its most delightful section. Having spent considerable time documenting how society misunderstood, marginalised and sometimes persecuted autistic individuals, Silberman turns to the communities they built for themselves.</p>
+
+        <p>Technology, particularly communication technology, played an important role. The story begins with ham radio, which allowed people to connect with others over considerable distances without the demands of face-to-face social interaction. Morse code offered a particularly interesting medium: communication without the usual social rituals, where the exchange of ideas mattered more than the performance of sociability.</p>
+
+        <p>Silberman traces the influence of Hugo Gernsback, the science-fiction magazine publisher who helped popularize amateur radio and science fiction fandom. These seemingly unrelated interests would eventually converge into communities where people who felt out of place in conventional society could find one another.</p>
+
+        <p>The discussion of science fiction is especially engaging. Silberman explores how stories about evolution, alien intelligence and alternative forms of humanity resonated with people who had themselves spent their lives being regarded as different. The fictional idea of elegant mutants, including the work of Samuel Lann, provides an intriguing illustration of how science fiction could offer an alternative understanding of human difference. In these stories, the unusual were not necessarily defective, and the supposedly normal were not always the heroes.</p>
+
+        <p>Science fiction fandom became a refuge, a meeting ground and eventually a means of self-expression. The internet expanded these possibilities enormously, allowing autistic individuals to connect, exchange ideas and develop communities without having to negotiate all the conventions of physical social interaction. What began with radio signals and specialized interests eventually became a powerful network of shared identity and collective voice.</p>
+
+        <p>There are also many wonderful little details in the book. Silberman points out that science-fiction enthusiasts did not invent the word <em>fan</em>, derived from the Latin <em>fanaticus</em>, meaning possessed by divine madness, but they established the first fandom in the modern sense. It is the sort of historical aside that makes this book such a pleasure to read.</p>
+
+        <p>And now you know a little more about the origins of the word <em>fan</em>.</p>
+
+        <p>There is a similar aside when Cavendish is introduced. Silberman reminds us that the word <em>scientist</em> did not exist in Cavendish's time. It was coined in the nineteenth century by William Whewell, as a counterpart to the word <em>artist</em>. Such details are sprinkled throughout the book, making it as much an exploration of intellectual and cultural history as a history of autism.</p>
+
+        <p>The book concludes on a hopeful note, with individuals such as Temple Grandin, one of the first autistic people to document and articulate the insights gained from her own experiences. Grandin went on to become a prominent authority on animal behaviour, a proponent of more humane livestock-handling practices and the author of numerous scientific papers. Her story is particularly powerful because it demonstrates what becomes possible when a person is allowed to develop their abilities rather than being defined exclusively by their difficulties.</p>
+
+        <p>That, ultimately, is the central argument of <em>NeuroTribes</em>. Autism is not simply a collection of deficits waiting to be corrected. It is a form of neurological variation that has always existed within humanity. Some autistic individuals will need substantial lifelong support; others will make extraordinary contributions in fields that benefit from their particular ways of thinking. Neither reality should erase the other.</p>
+
+        <p>What makes Silberman's book so valuable is the breadth of its ambition. It moves effortlessly between the history of science, medicine, Nazi Germany, eugenics, popular culture, science fiction, technology and the intimate experiences of families. It is exceptionally well researched without reading like an academic dissertation. More importantly, it never loses sight of the human beings behind the historical events and medical terminology.</p>
+
+        <p>There is an uncomfortable lesson here about the relationship between society and difference. We have repeatedly mistaken unfamiliar behaviour for defective behaviour, and our confidence in these judgments has often exceeded the scientific evidence supporting them. The history of autism is, in many ways, a history of society's own prejudices.</p>
+      </article>
+
+      <aside class="pullquote">
+        <div>Instead of wondering why certain people cannot behave like the rest of us, perhaps we should ask why our definition of 'the rest of us' is so narrow.</div>
+        <small>The question at the heart of <em>NeuroTribes</em></small>
+      </aside>
+
+      <article class="review-copy">
+        <p><em>NeuroTribes</em> is a book full of information, but its greatest achievement is not the information itself. It changes the questions we ask. Instead of wondering why certain people cannot behave like the rest of us, perhaps we should ask why our definition of 'the rest of us' is so narrow.</p>
+      </article>
+
+      <section class="verdict">
+        <div class="section-label">The verdict</div>
+        <p>A thoroughly researched, deeply humane and intellectually rewarding book. Five stars, without hesitation.</p>
+        <div class="stars mt-3" aria-hidden="true">★★★★★</div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer">Reading notes · A five-star review</div>
+    </footer>
+  </div>
+</body>
+</html>
