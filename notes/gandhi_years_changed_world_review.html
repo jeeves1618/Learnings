@@ -1,360 +1,173 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="A five-star review of Gandhi: The Years That Changed the World by Ramachandra Guha."
-    />
-    <title>Gandhi: The Years That Changed the World — Book Review</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <style>
-      :root {
-        --ink: #292821;
-        --muted: #777365;
-        --paper: #fbf8f1;
-        --accent: #9b6b35;
-        --line: #e8dfd0;
-      }
-      body {
-        background: var(--paper);
-        color: var(--ink);
-        font-family: Georgia, "Times New Roman", serif;
-      }
-      .page-wrap {
-        max-width: 900px;
-      }
-      .eyebrow {
-        font:
-          700 0.76rem/1.4 system-ui,
-          sans-serif;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-        color: var(--accent);
-      }
-      .review-card {
-        background: #fffdf9;
-        border: 1px solid var(--line);
-        border-radius: 1.1rem;
-        overflow: hidden;
-        box-shadow: 0 16px 42px rgba(57, 43, 24, 0.07);
-      }
-      .hero {
-        background: linear-gradient(135deg, #f1e6d5, #fbf8f1 72%);
-        border-bottom: 1px solid var(--line);
-      }
-      h1 {
-        font-size: clamp(2.35rem, 7vw, 4.25rem);
-        line-height: 1.02;
-        letter-spacing: -0.035em;
-      }
-      .author {
-        font:
-          1.05rem/1.5 system-ui,
-          sans-serif;
-        color: var(--muted);
-      }
-      .stars {
-        color: #b47a2b;
-        letter-spacing: 0.12em;
-        font:
-          1.4rem/1.2 system-ui,
-          sans-serif;
-      }
-      .rating-label {
-        font:
-          700 0.78rem/1.4 system-ui,
-          sans-serif;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: var(--muted);
-      }
-      .review-copy {
-        font-size: 1.13rem;
-        line-height: 1.9;
-      }
-      .review-copy p {
-        margin-bottom: 1.25rem;
-      }
-      .pullquote {
-        border-left: 3px solid var(--accent);
-        padding: 0.25rem 0 0.25rem 1.2rem;
-        font-size: 1.35rem;
-        line-height: 1.55;
-        color: #5d4a35;
-      }
-      .verdict {
-        background: #f4ecdf;
-        border: 1px solid var(--line);
-        border-radius: 0.75rem;
-      }
-      .meta-label {
-        font:
-          700 0.72rem/1.4 system-ui,
-          sans-serif;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: var(--muted);
-      }
-      .meta-value {
-        font:
-          500 0.95rem/1.5 system-ui,
-          sans-serif;
-      }
-      footer {
-        color: var(--muted);
-        font:
-          0.82rem/1.5 system-ui,
-          sans-serif;
-      }
-      @media print {
-        body {
-          background: white;
-        }
-        .review-card {
-          box-shadow: none;
-        }
-        .container {
-          max-width: 100%;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <main class="container page-wrap py-4 py-md-5">
-      <article class="review-card mx-auto">
-        <header class="hero p-4 p-md-5">
-          <div class="eyebrow mb-3">Book Review · History &amp; Politics</div>
-          <h1 class="mb-3">
-            Gandhi:<br class="d-none d-sm-block" />
-            The Years That Changed the World
-          </h1>
-          <div class="author mb-4">by Ramachandra Guha</div>
-          <div class="d-flex flex-wrap align-items-center gap-3">
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <div>
-              <div class="rating-label">A five-star read</div>
-              <div class="small text-secondary">
-                The nation builder who helped make a diverse India imaginable
-              </div>
-            </div>
-          </div>
-        </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A five-star review of Gandhi: The Years That Changed the World, 1914–1948 by Ramachandra Guha — a portrait of Gandhi's contradictions, intellectual evolution, and role in imagining India.">
+  <title>Gandhi: The Years That Changed the World — Ramachandra Guha | Book Review</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f5f0e7;
+      --paper-deep: #eae1d3;
+      --ink: #282720;
+      --muted: #716d63;
+      --accent: #8b4b35;
+      --accent-dark: #633322;
+      --rule: #d8cdbd;
+      --card: rgba(255, 253, 248, .78);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 12% 0%, rgba(255,255,255,.72), transparent 38rem),
+        var(--paper);
+      font-family: "Libre Baskerville", Georgia, serif;
+      line-height: 1.88;
+      font-size: 16px;
+    }
+    .topline { height: 7px; background: linear-gradient(90deg, var(--accent-dark), #b47755, #d1aa83); }
+    .page-shell { max-width: 900px; }
+    .hero {
+      padding: clamp(3.2rem, 8vw, 6.2rem) clamp(1.25rem, 5vw, 4rem) 2.6rem;
+      text-align: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .eyebrow, .meta, .section-label, .footer, .rating-label {
+      font-family: "DM Sans", sans-serif;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .eyebrow { color: var(--accent); font-size: .72rem; font-weight: 700; margin-bottom: 1.35rem; }
+    h1 {
+      font-size: clamp(2.25rem, 5.8vw, 4.2rem);
+      line-height: 1.12; letter-spacing: -.055em;
+      margin: 0 auto 1rem; max-width: 790px; font-weight: 700;
+    }
+    .subtitle { font-family: "DM Sans", sans-serif; color: var(--muted); font-size: 1.02rem; margin-bottom: 1.6rem; }
+    .stars { color: var(--accent); font-family: "DM Sans", sans-serif; font-size: 1.35rem; letter-spacing: .18em; margin: .65rem 0 .25rem; }
+    .rating-label { color: var(--muted); font-size: .65rem; font-weight: 700; }
+    .meta-row {
+      display: flex; justify-content: center; flex-wrap: wrap; gap: .55rem 1.5rem;
+      margin-top: 1.65rem; color: var(--muted); font: 500 .78rem "DM Sans", sans-serif;
+    }
+    .meta-row span + span::before { content: "•"; color: #b28a70; margin-right: 1.5rem; }
+    main { padding: 2.7rem clamp(1.25rem, 5vw, 4rem) 4rem; }
+    .standfirst {
+      font-size: 1.16rem; line-height: 1.85; color: #403b32;
+      margin: 0 auto 2.5rem; max-width: 720px;
+    }
+    .pullquote {
+      margin: 2.8rem 0; padding: 1.5rem 1.8rem 1.55rem;
+      border-left: 4px solid var(--accent); background: var(--card);
+      box-shadow: 0 8px 28px rgba(66, 48, 29, .045);
+      color: var(--accent-dark); font-size: 1.25rem; line-height: 1.65;
+    }
+    .pullquote small {
+      display: block; margin-top: .8rem; color: var(--muted);
+      font: 600 .68rem "DM Sans", sans-serif; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .review-copy { max-width: 720px; margin: 0 auto; }
+    .review-copy p { margin: 0 0 1.45rem; }
+    .review-copy em { color: #493d31; }
+    .verdict {
+      max-width: 720px; margin: 3rem auto 0; padding: 1.7rem 1.8rem;
+      border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); text-align: center;
+    }
+    .verdict .section-label { color: var(--accent); font-size: .67rem; font-weight: 700; margin-bottom: .85rem; }
+    .verdict p { font-size: 1.08rem; margin: 0; }
+    footer { padding: 1.5rem 1rem 2.3rem; text-align: center; border-top: 1px solid var(--rule); color: var(--muted); }
+    .footer { font-size: .62rem; }
+    @media (max-width: 575.98px) {
+      body { font-size: 15px; line-height: 1.82; }
+      .hero { padding-top: 3.3rem; }
+      .meta-row { gap: .45rem .8rem; }
+      .meta-row span + span::before { margin-right: .8rem; }
+      .pullquote { padding: 1.2rem 1.25rem; font-size: 1.1rem; }
+    }
+    @media print {
+      @page { margin: 18mm; }
+      body { background: #fff; color: #111; font-size: 11pt; }
+      .topline { height: 3px; }
+      .hero { padding: 1.2rem 0 1.4rem; }
+      main { padding: 1.4rem 0; }
+      .pullquote { box-shadow: none; background: #f7f4ef; }
+      footer { padding-bottom: 0; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <div class="container page-shell px-0">
+    <header class="hero">
+      <div class="eyebrow">A book review</div>
+      <h1>Gandhi: The Years That Changed the World</h1>
+      <div class="subtitle">1914–1948 · Ramachandra Guha</div>
+      <div class="stars" aria-label="Five out of five stars">★★★★★</div>
+      <div class="rating-label">Five-star review</div>
+      <div class="meta-row">
+        <span>Ramachandra Guha</span>
+        <span>History · Politics · Biography</span>
+      </div>
+    </header>
 
-        <section class="p-4 p-md-5">
-          <div
-            class="row g-3 mb-4 pb-4 border-bottom"
-            style="border-color: var(--line) !important"
-          >
-            <div class="col-6 col-md-4">
-              <div class="meta-label mb-1">Author</div>
-              <div class="meta-value">Ramachandra Guha</div>
-            </div>
-            <div class="col-6 col-md-4">
-              <div class="meta-label mb-1">Rating</div>
-              <div class="meta-value">5 / 5 stars</div>
-            </div>
-            <div class="col-12 col-md-4">
-              <div class="meta-label mb-1">Themes</div>
-              <div class="meta-value">
-                Gandhi · Nation-building · Independence
-              </div>
-            </div>
-          </div>
+    <main>
+      <p class="standfirst">I began Ramachandra Guha’s thousand-page account of Gandhi without any particular devotion to its subject. I emerged from it considerably more impressed. This is not a book that asks us to admire Gandhi by suspending judgment. Its achievement is almost the opposite: it restores him to his full, difficult proportions—a politician, moralist, negotiator, reformer and nation-builder, capable of extraordinary insight and of convictions that could be bafflingly wrong.</p>
 
-          <div class="review-copy">
-            <p>
-              I wasn't particularly a Gandhi admirer before picking up this
-              book. I am considerably more so now. Ramachandra Guha has produced
-              an extraordinary, deeply researched account of Gandhi's life from
-              his return to India from South Africa. It takes nearly a thousand
-              pages to appreciate the man in all his complexity, but every page
-              is worth the investment.
-            </p>
+      <article class="review-copy">
+        <p>What held my attention most was Gandhi’s capacity to change his mind. He seems, in retrospect, to have practised a kind of Bayesian politics: encountering new evidence, testing old convictions against experience, and revising his position, sometimes radically. In his twenties in South Africa, he held the ugly and deeply prejudiced belief that Indians were superior to native Africans. In India, he became an implacable opponent of untouchability, even as his thinking about caste remained hesitant and inconsistent for years. Eventually, he went further, questioning the authority of any religious text that sanctioned discrimination by birth.</p>
 
-            <p>
-              What fascinated me most was Gandhi's ability to learn and revise
-              his worldview. In a sense, he was a Bayesian thinker long before
-              the term became fashionable. In his twenties in South Africa, he
-              held the deeply prejudiced view that Indians were superior to
-              native Africans. In India, he became a fierce opponent of
-              untouchability, although he remained ambivalent about caste for a
-              considerable period. Eventually, his thinking evolved to the
-              extent that he questioned the very legitimacy of religious
-              scriptures that sanctioned discrimination by birth.
-            </p>
+        <p>“If a scripture is found to sanction distinctions of high and low, caste or distinctions of color, it does not deserve the name of scripture,” he wrote. The sentence is striking not only for its moral clarity, but for the distance Gandhi had travelled to arrive at it.</p>
 
-            <blockquote class="pullquote my-4">
-              “If a scripture is found to sanction distinctions of high and low,
-              caste or distinctions of color, it does not deserve the name of
-              scripture.”
-            </blockquote>
+        <p>Unlike many politicians, Gandhi did not make a career of pretending that his views had always been perfectly formed. He was unusually candid about intellectual change. “I do not need to refer to my past writings to say what I believe today, because only what I believe today counts,” he once said. There is something bracing about this refusal to treat consistency as a virtue in itself. For Gandhi, the obligation was not to defend yesterday’s opinion; it was to keep trying to get closer to the truth. His earlier positions deserve scrutiny, certainly. But to judge him only by the beliefs he later abandoned is to mistake a record of learning for a record of hypocrisy.</p>
 
-            <p>
-              What distinguishes Gandhi from many modern politicians is that he
-              never tried to conceal these transformations. He was remarkably
-              open about changing his mind. He once wrote:
-            </p>
+        <p>Guha is particularly good at showing how Gandhi’s politics extended beyond the familiar story of the freedom struggle. The episodes in Noakhali, Bihar and Delhi, where communal violence threatened to turn neighbours into enemies, reveal a figure whose authority was at once political and intensely personal. In Noakhali, in what is now Bangladesh, Gandhi walked from village to village, stayed among those who had suffered, and tried to restore the possibility of coexistence. He did not arrive with an army or a police force. He arrived with his own presence, his insistence on listening, and a moral authority that could still make people pause.</p>
 
-            <blockquote class="pullquote my-4">
-              “I do not need to refer to my past writings to say what I believe
-              today, because only what I believe today counts.”
-            </blockquote>
+        <p>Lord Mountbatten, comparing the situation in Bengal with the violence in Punjab, offered a remarkable assessment: “In the Punjab we have 55 thousand soldiers and large-scale rioting on our hands. In Bengal our forces consist of one man, and there is no rioting.” That one man was Gandhi. The remark is often repeated because it sounds almost impossible. Guha’s account makes clear that it was not magic, nor a simple triumph of saintliness. It was the result of painstaking work, personal risk and a political method that treated peace as something to be built, village by village.</p>
 
-            <p>
-              There is something deeply admirable about this intellectual
-              honesty. Gandhi did not consider changing one's mind a weakness or
-              an embarrassment. Unfortunately, this very willingness to evolve
-              has made him an easy punching bag for India's armchair critics and
-              pseudo-intellectuals, who prefer to judge his earlier positions
-              without acknowledging the journey that followed.
-            </p>
+        <p>I found myself thinking of Gandhi less as a freedom fighter who also helped make a country, and more as a nation-builder whose contribution to independence was one part of a larger achievement. At a moment when influential leaders argued that people of different religions and castes could not inhabit a single political home, Gandhi refused the premise. His idea of India was not a uniform nation in which differences would eventually disappear. It was a shared country whose legitimacy depended on making room for them. That vision seems especially consequential when set against the pressures and fears of the time.</p>
 
-            <p>
-              And then there is Gandhi the nation builder, a dimension that I
-              suspect is often underappreciated. When communal violence erupted
-              in Noakhali, in present-day Bangladesh, Gandhi walked through the
-              affected villages, stayed among the victims and worked
-              relentlessly to restore peace. He did the same in Bihar and Delhi.
-              His efforts in Bengal prompted Lord Mountbatten to make the
-              remarkable observation:
-            </p>
+        <p>He was, of course, a man of contradictions. Gandhi encouraged women to enter public life, drew them into the national movement and helped create a political culture in which figures such as Sarojini Naidu could rise to positions of national leadership. Yet his views within the family could remain distinctly traditional. He could advocate women’s public emancipation while holding restrictive ideas about their domestic roles. The contrast is not easily resolved, and Guha is wise not to resolve it for us. Gandhi could be progressive in one sphere and conservative in another, sometimes without seeming to notice the distance between the two.</p>
 
-            <blockquote class="pullquote my-4">
-              “In the Punjab we have 55 thousand soldiers and large-scale
-              rioting on our hands. In Bengal our forces consist of one man, and
-              there is no rioting.”
-            </blockquote>
+        <p>Perhaps this ability to inhabit competing impulses helped make him such a formidable negotiator. He was not easily filed under a single political or ideological label. Nor was his influence confined to his own leadership. Around him emerged an extraordinary company of political figures: Jawaharlal Nehru, Vallabhbhai Patel, Maulana Abul Kalam Azad, Sarojini Naidu, Rajendra Prasad, J. B. Kripalani and Kamaladevi Chattopadhyay, among others. Gandhi did not simply lead a movement; he helped create the conditions in which a generation of leaders could find their voice. It is difficult not to wonder how different the political inheritance of the subcontinent might have been had other leaders possessed a similar instinct for cultivating talent.</p>
 
-            <p>
-              That one man was Gandhi. I increasingly see him as a nation
-              builder first and a freedom fighter second. His contribution to
-              India's independence was enormous, but his greater achievement may
-              well have been helping hold together a country that seemed almost
-              impossible to hold together. At a time when several political
-              leaders argued that people belonging to different religions and
-              castes could not coexist in one country, Gandhi steadfastly
-              refused to accept that premise. He believed in an India that
-              accommodated its extraordinary diversity rather than seeking to
-              erase it. In the context of his times, that was a remarkably
-              progressive vision.
-            </p>
+        <p>None of this requires us to overlook Gandhi’s failures. His preoccupation with celibacy and abstinence became, particularly in the later years, an increasingly consuming and at times disturbing obsession. He sometimes made his private sexual thoughts carry an implausible share of the moral burden of the nation. His insistence that absolute non-violence should guide responses even to Nazi and Fascist aggression during the Second World War strikes me as profoundly impractical, detached from the immediate realities of a world confronting organised brutality. These were not incidental eccentricities. They were serious limitations in his moral and political judgment.</p>
 
-            <p>
-              He was, however, a man of multitudes and contradictions. He
-              championed women's participation in public life, brought women
-              into the national movement and helped create the political space
-              in which Sarojini Naidu became the first Indian woman president of
-              the Congress, decades before women led major political parties in
-              the United States or Britain. Yet, within the family, Gandhi
-              continued to hold rather traditional views about women's roles. He
-              could be progressive in one dimension and deeply conservative in
-              another.
-            </p>
+        <p>But the book’s power lies partly in its refusal to make the case for Gandhi by editing out the evidence against him. Guha gives us the whole, unruly person: the extraordinary organiser and the sometimes exasperating moral absolutist; the advocate of social reform and the bearer of inherited prejudices; the political realist who could also make demands that seemed to belong to another world. The contradictions do not cancel one another. They are part of the historical figure we have to reckon with.</p>
 
-            <p>
-              Perhaps it was this ability to hold seemingly irreconcilable
-              positions that made him such an extraordinary negotiator and
-              politician. He was not a man who could be neatly categorised.
-            </p>
+        <p>One of the book’s most absorbing achievements is its account of the effect Gandhi had on the British establishment. In 1942, Winston Churchill and Viceroy Linlithgow could imagine British rule in India continuing for decades. Within five years, the empire had relinquished its most important possession. Gandhi did not possess military power. His instruments were mass mobilisation, negotiation, moral pressure and an acute understanding of the vulnerabilities concealed beneath imperial confidence. Guha makes us see how thoroughly Gandhi unsettled the British ruling class—not merely by opposing its policies, but by challenging its claim to moral legitimacy.</p>
 
-            <p>
-              His capacity to nurture leadership was equally remarkable.
-              Jawaharlal Nehru, Vallabhbhai Patel, Maulana Abul Kalam Azad,
-              Sarojini Naidu, Rajendra Prasad, Jivatram Bhagwandas Kripalani and
-              Kamaladevi Chattopadhyay were among the formidable leaders who
-              emerged and flourished in the political ecosystem he helped
-              create. Gandhi did not merely lead a movement; he helped create an
-              entire generation of leaders. One is tempted to ask the obvious
-              question: how many such leaders did Jinnah leave behind?
-            </p>
+        <p>I finished the book thinking, too, of the Nobel Peace Prize that Gandhi never received. He was nominated several times, but the prize eluded him, including in 1948, the year of his assassination. The committee’s failure to recognise him remains an awkward episode in the prize’s history. The political circumstances surrounding the British Empire and post-war Europe make the omission particularly difficult to regard as a merely administrative oversight. It is tempting to imagine how different the record might look had the committee found the courage to honour him while he was alive.</p>
 
-            <p>
-              Of course, Gandhi was not without his deeply problematic beliefs.
-              His obsession with celibacy and abstinence, particularly during
-              the latter half of his life, increasingly became an irrational
-              preoccupation. He sometimes connected personal sexual thoughts and
-              desires to the larger moral and political problems facing India.
-              His insistence on extending the principle of absolute non-violence
-              to confronting Nazi and Fascist aggression during the Second World
-              War was also, in my view, impractical and detached from the brutal
-              realities of the time. These are not trivial shortcomings, and
-              Guha does not require us to pretend otherwise.
-            </p>
+        <p>I started Guha’s book without being especially fond of Gandhi. I finished it persuaded that he was a genuinely singular historical figure—not because he was right about everything, but because he was capable of learning, because he understood the possibilities and constraints of his moment, and because he repeatedly tried to act within them. His contradictions make him human; his achievements make him extraordinary.</p>
 
-            <p>
-              But perhaps the most remarkable part of the book is its account of
-              how Gandhi unsettled the British establishment. In 1942, Churchill
-              and Viceroy Linlithgow appeared convinced that British rule in
-              India could continue for another thirty years. Yet, within five
-              years, the British were gone. The book makes you appreciate just
-              how profoundly Gandhi challenged the arrogance, confidence and
-              moral legitimacy of the British ruling class. He did not
-              accomplish this through military might, but through an
-              extraordinary combination of mass mobilisation, political
-              negotiation, moral conviction and an understanding of the
-              vulnerabilities of the empire.
-            </p>
-
-            <p>
-              I also cannot help feeling that Gandhi deserved the Nobel Peace
-              Prize. He was nominated several times but never received it. The
-              Nobel Committee's failure to recognise him, particularly in 1948,
-              remains an unfortunate episode in the history of the prize. The
-              geopolitical considerations surrounding the British Empire and its
-              European allies make the omission all the more uncomfortable to
-              reflect upon.
-            </p>
-
-            <p>
-              I started this book without being particularly fond of Gandhi. I
-              finished it convinced that he was a genuinely unique historical
-              figure. Not because he was right about everything, but because he
-              understood the possibilities and limitations of his time and
-              repeatedly attempted to do what he believed was best in the
-              circumstances. His contradictions make him human; his achievements
-              make him extraordinary.
-            </p>
-
-            <p>
-              Guha deserves enormous credit for presenting Gandhi without either
-              deifying or dismissing him. He gives us the historical context,
-              the political calculations, the personal eccentricities, the
-              intellectual evolution and, above all, the sheer scale of the man.
-            </p>
-
-            <blockquote class="pullquote my-4">
-              Perhaps Gandhi's greatest achievement was not simply helping India
-              win its freedom, but helping Indians believe that people so
-              different from one another could inhabit the same nation.
-            </blockquote>
-
-            <p>
-              A thousand pages well spent. An essential read for anyone
-              interested in Gandhi, India's independence and, more importantly,
-              the idea of India.
-            </p>
-          </div>
-
-          <div class="verdict p-3 p-md-4 mt-4">
-            <div class="eyebrow mb-2">The verdict</div>
-            <p class="mb-0">
-              A compelling portrait of Gandhi not as a Mahatma but extraordinary
-              nation builder—one whose intellectual evolution, political
-              imagination and commitment to a plural India helped shape the
-              country we know today.
-            </p>
-          </div>
-        </section>
+        <p>Guha deserves enormous credit for the balance and scale of this portrait. He neither deifies Gandhi nor reduces him to a convenient collection of failings. He gives us the historical setting, the political calculations, the private eccentricities, the evolution of ideas and the sheer magnitude of the undertaking. The thousand pages are not a demand for patience so much as an invitation to exchange the familiar icon for a complicated human being.</p>
       </article>
-      <footer class="text-center mt-4">
-        A personal book review · Designed for comfortable reading on desktop and
-        mobile
-      </footer>
+
+      <aside class="pullquote">
+        <div>Perhaps Gandhi’s greatest achievement was not simply helping India win its freedom, but helping Indians believe that people so different from one another could inhabit the same nation.</div>
+        <small>The idea of India at the heart of Guha’s biography</small>
+      </aside>
+
+      <article class="review-copy">
+        <p>That, finally, is what stayed with me. Gandhi’s most enduring achievement may have been his insistence that India did not have to choose between its diversity and its unity. A thousand pages well spent—and an essential read for anyone interested in Gandhi, the independence movement, or the difficult, unfinished idea of India.</p>
+      </article>
+
+      <section class="verdict">
+        <div class="section-label">The verdict</div>
+        <p>A monumental, humane and unsparing biography. Five stars, without hesitation.</p>
+      </section>
     </main>
-  </body>
+
+    <footer>
+      <div class="footer">A considered read · Five stars</div>
+    </footer>
+  </div>
+</body>
 </html>

@@ -1,0 +1,1486 @@
+<!doctype html>
+
+<html lang="en">
+
+  <head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>A new Genre of History</title>
+
+    <style>
+
+      :root {
+
+        --ink: #242321;
+
+        --muted: #6d6a65;
+
+        --paper: #f7f5f0;
+
+        --card: #fffefa;
+
+        --rule: #dedad1;
+
+        --accent: #8c4b36;
+
+      }
+
+      * {
+
+        box-sizing: border-box;
+
+      }
+
+      html {
+
+        scroll-behavior: smooth;
+
+      }
+
+      body {
+
+        margin: 0;
+
+        background: var(--paper);
+
+        color: var(--ink);
+
+        font-family: Georgia, "Times New Roman", serif;
+
+        line-height: 1.65;
+
+      }
+
+      .page {
+
+        width: min(1080px, calc(100% - 40px));
+
+        margin: auto;
+
+      }
+
+      header {
+
+        padding: 76px 0 48px;
+
+        border-bottom: 1px solid var(--rule);
+
+      }
+
+      .eyebrow {
+
+        color: var(--accent);
+
+        text-transform: uppercase;
+
+        letter-spacing: 0.16em;
+
+        font:
+
+          700 11px Arial,
+
+          sans-serif;
+
+        margin-bottom: 18px;
+
+      }
+
+      h1 {
+
+        font-size: clamp(2.5rem, 6vw, 4.7rem);
+
+        line-height: 1.04;
+
+        font-weight: 400;
+
+        letter-spacing: -0.045em;
+
+        max-width: 850px;
+
+        margin: 0 0 24px;
+
+      }
+
+      .dek {
+
+        color: #514e49;
+
+        font-size: 1.2rem;
+
+        max-width: 850px;
+
+      }
+
+      .intro {
+
+        max-width: 100%;
+        width: 100%;
+
+        padding: 34px 0 8px;
+
+        font-size: 1.05rem;
+
+      }
+
+      .intro p {
+
+        margin: 0 0 17px;
+
+      }
+
+      h2 {
+
+        font-size: 1.9rem;
+
+        font-weight: 400;
+
+        letter-spacing: -0.025em;
+
+        margin: 64px 0 24px;
+
+        padding-bottom: 13px;
+
+        border-bottom: 1px solid var(--rule);
+
+      }
+
+      .book-list {
+
+        display: grid;
+
+        gap: 22px;
+
+      }
+
+      .book {
+
+        display: grid;
+
+        grid-template-columns: 190px 1fr;
+
+        gap: 30px;
+
+        background: var(--card);
+
+        border: 1px solid #e9e5dc;
+
+        padding: 25px;
+
+        box-shadow: 0 5px 18px rgba(40, 34, 25, 0.035);
+
+      }
+
+      .cover-wrap {
+
+        display: flex;
+
+        align-items: flex-start;
+
+        justify-content: center;
+
+      }
+
+      .cover {
+
+        width: 164px;
+
+        height: 246px;
+
+        object-fit: contain;
+
+        display: block;
+
+        filter: drop-shadow(3px 6px 7px rgba(0, 0, 0, 0.18));
+
+      }
+
+      .cover-fallback {
+
+        width: 164px;
+
+        height: 246px;
+
+        display: none;
+
+        padding: 18px 14px;
+
+        background: #e9e3d7;
+
+        border: 1px solid #d5cbbb;
+
+        color: #39332d;
+
+        box-shadow: 3px 6px 7px rgba(0, 0, 0, 0.15);
+
+        text-align: center;
+
+        align-items: center;
+
+        justify-content: center;
+
+        flex-direction: column;
+
+      }
+
+      .cover-fallback strong {
+
+        font-size: 1.15rem;
+
+        line-height: 1.2;
+
+      }
+
+      .cover-fallback small {
+
+        margin-top: 14px;
+
+        font:
+
+          11px Arial,
+
+          sans-serif;
+
+      }
+
+      .book-number {
+
+        color: var(--accent);
+
+        font:
+
+          700 11px Arial,
+
+          sans-serif;
+
+        letter-spacing: 0.14em;
+
+        text-transform: uppercase;
+
+      }
+
+      h3 {
+
+        margin: 6px 0 3px;
+
+        font-size: 1.48rem;
+
+        line-height: 1.25;
+
+      }
+
+      .author {
+
+        color: var(--muted);
+
+        font-style: italic;
+
+        margin-bottom: 16px;
+
+      }
+
+      .book p {
+
+        margin: 0 0 13px;
+
+      }
+
+      .why {
+
+        color: #3f3b36;
+
+      }
+
+      .why strong {
+
+        color: var(--accent);
+
+      }
+
+      .closing {
+
+        margin: 58px 0 70px;
+
+        padding: 28px 32px;
+
+        background: #eee9df;
+
+        border-left: 3px solid var(--accent);
+
+      }
+
+      .closing h2 {
+
+        margin: 0 0 12px;
+
+        padding: 0;
+
+        border: 0;
+
+        font-size: 1.65rem;
+
+      }
+
+      footer {
+
+        border-top: 1px solid var(--rule);
+
+        padding: 22px 0 36px;
+
+        color: var(--muted);
+
+        font:
+
+          12px/1.5 Arial,
+
+          sans-serif;
+
+      }
+
+      @media (max-width: 650px) {
+
+        .page {
+
+          width: calc(100% - 26px);
+
+        }
+
+        header {
+
+          padding-top: 48px;
+
+        }
+
+        .book {
+
+          grid-template-columns: 104px minmax(0, 1fr);
+
+          gap: 18px;
+
+          padding: 16px;
+
+        }
+
+        .cover,
+
+        .cover-fallback {
+
+          width: 96px;
+
+          height: 145px;
+
+        }
+
+        .cover-fallback {
+
+          padding: 8px;
+
+        }
+
+        .cover-fallback strong {
+
+          font-size: 0.78rem;
+
+        }
+
+        .cover-fallback small {
+
+          font-size: 8px;
+
+          margin-top: 7px;
+
+        }
+
+        h3 {
+
+          font-size: 1.15rem;
+
+        }
+
+        .book p {
+
+          font-size: 0.95rem;
+
+        }
+
+      }
+
+      @media print {
+
+        body {
+
+          background: white;
+
+        }
+
+        .book {
+
+          break-inside: avoid;
+
+          box-shadow: none;
+
+        }
+
+        header {
+
+          padding-top: 30px;
+
+        }
+
+      }
+
+    </style>
+
+  </head>
+
+  <body>
+
+    <main class="page">
+
+      <header>
+
+        <div class="eyebrow">A reading shelf · Narrative nonfiction</div>
+
+        <h1>A new Genre of History</h1>
+
+        <div class="dek">
+
+          Books that give a biography to an idea, a disease, an invention, an
+
+          institution or a human endeavour.
+
+        </div>
+
+      </header>
+
+      <section class="intro">
+
+        <p>
+
+          I think I've found a particularly interesting reading category:
+
+          <strong
+
+            >narrative histories of ideas, diseases, inventions, institutions
+
+            and human endeavours.</strong
+
+          >
+
+        </p>
+
+        <p>
+
+          These are books in which the author takes something we now take for
+
+          granted—or perhaps something we barely understand—and reconstructs its
+
+          history through people, scientific discoveries, intellectual
+
+          rivalries, accidents, failures and social change.
+
+        </p>
+
+        <p>
+
+         What makes these books so compelling is that they do more than explain a subject. They give it a history, a human dimension and a place in the larger story of how we came to understand the world. They trace the evolution of ideas, the people who shaped them, the misconceptions that endured, the discoveries that changed our thinking, and the social forces that influenced their course. Whether the subject is a disease, a scientific breakthrough, an invention, an institution or an entire civilisation, the best of these books turn what might otherwise be an academic account into an absorbing human story.
+
+        </p>
+
+        <p>I have listed the books that share three qualities:</p>
+
+        <ul>
+
+          <li>
+
+            <strong>A subject with a fascinating history</strong>, rather than
+
+            simply a collection of facts.
+
+          </li>
+
+          <li>
+
+            <strong>Deep research presented as storytelling</strong>, with real
+
+            people and intellectual conflicts.
+
+          </li>
+
+          <li>
+
+            <strong>A larger human story</strong> that leaves you thinking
+
+            differently about the subject after finishing the book.
+
+          </li>
+
+        </ul>
+
+      </section>
+
+      <h2>1. Science, medicine and the human body</h2>
+
+      <section class="book-list">
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/the-emperor-of-all-maladies.jpg"
+
+              alt="The Emperor of All Maladies by Siddhartha Mukherjee book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Emperor of All Maladies</strong
+
+              ><small>SIDDHARTHA MUKHERJEE</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">01</div>
+
+            <h3><em>The Emperor of All Maladies: A Biography of Cancer</em></h3>
+
+            <div class="author">Siddhartha Mukherjee</div>
+
+            <p>
+
+              A sweeping history of cancer, tracing the disease from ancient
+
+              descriptions to the modern era of chemotherapy, targeted
+
+              treatments and the search for a cure. Mukherjee brings together
+
+              patients, doctors, researchers and scientific breakthroughs to
+
+              tell the story of medicine's long struggle with a formidable
+
+              adversary.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> This is the model for the kind of
+
+              narrative nonfiction you are looking for: deeply researched
+
+              science told through human lives, setbacks, discoveries and
+
+              changing ideas. It gives a disease something like a biography.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/neurotribes.jpg"
+
+              alt="NeuroTribes by Steve Silberman book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>NeuroTribes</strong><small>STEVE SILBERMAN</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">02</div>
+
+            <h3>
+
+              <em
+
+                >NeuroTribes: The Legacy of Autism and the Future of
+
+                Neurodiversity</em
+
+              >
+
+            </h3>
+
+            <div class="author">Steve Silberman</div>
+
+            <p>
+
+              A history of autism and the people whose lives have shaped our
+
+              understanding of it. Silberman follows the scientists, families
+
+              and autistic individuals who challenged prevailing assumptions,
+
+              exposing how research, diagnosis and public attitudes evolved over
+
+              time.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> Like
+
+              <em>The Emperor of All Maladies</em>, it turns a subject often
+
+              reduced to clinical definitions into a rich human history. Its
+
+              strength is the way it connects scientific ideas with lived
+
+              experience and the wider social consequences of how we define
+
+              difference.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/01-the-gene-an-intimate-history.jpg"
+
+              alt="The Gene: An Intimate History by Siddhartha Mukherjee book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Gene: An Intimate History</strong
+
+              ><small>SIDDHARTHA MUKHERJEE</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">03 · Start here</div>
+
+            <h3><em>The Gene: An Intimate History</em></h3>
+
+            <div class="author">Siddhartha Mukherjee</div>
+
+            <p>
+
+              The natural successor to The Emperor of All Maladies. The story of
+
+              how humanity discovered heredity, unravelled DNA and eventually
+
+              acquired the ability to edit its own genetic inheritance. It also
+
+              confronts the dark history of eugenics.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> It combines scientific discovery,
+
+              human ambition, ethical dilemmas and family history.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/02-the-ghost-map.jpg"
+
+              alt="The Ghost Map by Steven Johnson book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Ghost Map</strong><small>STEVEN JOHNSON</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">04</div>
+
+            <h3><em>The Ghost Map</em></h3>
+
+            <div class="author">Steven Johnson</div>
+
+            <p>
+
+              The story of London's 1854 cholera outbreak and the investigation
+
+              that helped establish the connection between contaminated water
+
+              and disease.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> A medical mystery, a detective story
+
+              and a history of epidemiology rolled into one. It shows how
+
+              observation, data and unconventional thinking can overturn
+
+              accepted wisdom.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/03-the-great-influenza.jpg"
+
+              alt="The Great Influenza by John M. Barry book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Great Influenza</strong><small>JOHN M. BARRY</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">05</div>
+
+            <h3><em>The Great Influenza</em></h3>
+
+            <div class="author">John M. Barry</div>
+
+            <p>
+
+              A history of the 1918 influenza pandemic, but also a history of
+
+              modern medicine, scientific institutions and the difficult
+
+              relationship between scientific evidence and political authority.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> Particularly interesting if you
+
+              enjoyed how Mukherjee brings together individual lives, scientific
+
+              progress and institutional failures.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/04-the-sixth-extinction.jpg"
+
+              alt="The Sixth Extinction by Elizabeth Kolbert book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Sixth Extinction</strong
+
+              ><small>ELIZABETH KOLBERT</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">06</div>
+
+            <h3><em>The Sixth Extinction</em></h3>
+
+            <div class="author">Elizabeth Kolbert</div>
+
+            <p>
+
+              The history of mass extinctions, the evolution of scientific
+
+              understanding of them, and the possibility that human activity is
+
+              causing another one.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> It makes geological time,
+
+              evolutionary biology and humanity's ecological footprint
+
+              surprisingly accessible. Winner of the Pulitzer Prize for General
+
+              Nonfiction.
+
+            </p>
+
+          </div>
+
+        </article>
+
+      </section>
+
+      <h2>2. Ideas, technology and inventions</h2>
+
+      <section class="book-list">
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/05-the-information.jpg"
+
+              alt="The Information: A History, a Theory, a Flood by James Gleick book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Information: A History, a Theory, a Flood</strong
+
+              ><small>JAMES GLEICK</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">07 · Especially relevant</div>
+
+            <h3><em>The Information: A History, a Theory, a Flood</em></h3>
+
+            <div class="author">James Gleick</div>
+
+            <p>
+
+              A history of information itself: from spoken language and African
+
+              talking drums to writing, telegraphy, computing and information
+
+              theory.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> Given our interest in AI and
+
+              technology, this could be particularly rewarding. It provides a
+
+              historical foundation for understanding why information has become
+
+              such a powerful organising principle of modern society.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/06-the-making-of-the-atomic-bomb.jpg"
+
+              alt="The Making of the Atomic Bomb by Richard Rhodes book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Making of the Atomic Bomb</strong
+
+              ><small>RICHARD RHODES</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">08</div>
+
+            <h3><em>The Making of the Atomic Bomb</em></h3>
+
+            <div class="author">Richard Rhodes</div>
+
+            <p>
+
+              The story of the scientific discoveries, personalities,
+
+              intellectual rivalries and political circumstances that led to the
+
+              atomic bomb.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> One of the great narrative histories
+
+              of science. It shows how abstract theoretical discoveries
+
+              eventually acquire extraordinary consequences in the real world.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/07-the-box.jpg"
+
+              alt="The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger by Marc Levinson book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong
+
+                >The Box: How the Shipping Container Made the World Smaller and
+
+                the World Economy Bigger</strong
+
+              ><small>MARC LEVINSON</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">09</div>
+
+            <h3>
+
+              <em
+
+                >The Box: How the Shipping Container Made the World Smaller and
+
+                the World Economy Bigger</em
+
+              >
+
+            </h3>
+
+            <div class="author">Marc Levinson</div>
+
+            <p>
+
+              The history of the humble shipping container and how
+
+              standardisation transformed ports, transportation, manufacturing
+
+              and global trade.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> A wonderful example of how an
+
+              apparently mundane invention can reshape the world. Particularly
+
+              interesting from a technology and business perspective.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/08-the-code-book.jpg"
+
+              alt="The Code Book by Simon Singh book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Code Book</strong><small>SIMON SINGH</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">10</div>
+
+            <h3><em>The Code Book</em></h3>
+
+            <div class="author">Simon Singh</div>
+
+            <p>
+
+              A history of cryptography, from ancient substitution ciphers to
+
+              the Enigma machine, codebreaking during World War II and modern
+
+              public-key cryptography.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> An unusually entertaining history of
+
+              mathematics, espionage, war and computing. It also gives you an
+
+              appreciation of the intellectual foundations of digital security.
+
+            </p>
+
+          </div>
+
+        </article>
+
+      </section>
+
+      <h2>3. Society, institutions and human civilisation</h2>
+
+      <section class="book-list">
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/09-the-anarchy.jpg"
+
+              alt="The Anarchy: The Relentless Rise of the East India Company by William Dalrymple book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong
+
+                >The Anarchy: The Relentless Rise of the East India
+
+                Company</strong
+
+              ><small>WILLIAM DALRYMPLE</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">11</div>
+
+            <h3>
+
+              <em
+
+                >The Anarchy: The Relentless Rise of the East India Company</em
+
+              >
+
+            </h3>
+
+            <div class="author">William Dalrymple</div>
+
+            <p>
+
+              The extraordinary history of a commercial corporation that
+
+              gradually acquired the powers of a state and came to dominate much
+
+              of the Indian subcontinent.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> It is a history of capitalism,
+
+              corporate power, political fragmentation and colonialism. The
+
+              parallels with modern corporations and their influence on
+
+              governments are fascinating.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/10-the-warmth-of-other-suns.jpg"
+
+              alt="The Warmth of Other Suns by Isabel Wilkerson book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Warmth of Other Suns</strong
+
+              ><small>ISABEL WILKERSON</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">12</div>
+
+            <h3><em>The Warmth of Other Suns</em></h3>
+
+            <div class="author">Isabel Wilkerson</div>
+
+            <p>
+
+              The history of the Great Migration, when millions of African
+
+              Americans left the American South for other parts of the United
+
+              States.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> Wilkerson tells a vast social
+
+              history through the lives of three individuals. An excellent
+
+              example of making large historical forces comprehensible through
+
+              personal stories.
+
+            </p>
+
+          </div>
+
+        </article>
+
+        <article class="book">
+
+          <div class="cover-wrap">
+
+            <img
+
+              class="cover"
+
+              src="images/11-the-butchering-art.jpg"
+
+              alt="The Butchering Art by Lindsey Fitzharris book cover"
+
+              onerror="
+
+                this.style.display = 'none';
+
+                this.nextElementSibling.style.display = 'flex';
+
+              "
+
+            />
+
+            <div class="cover-fallback">
+
+              <strong>The Butchering Art</strong
+
+              ><small>LINDSEY FITZHARRIS</small>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <div class="book-number">13</div>
+
+            <h3><em>The Butchering Art</em></h3>
+
+            <div class="author">Lindsey Fitzharris</div>
+
+            <p>
+
+              The story of Joseph Lister and the transformation of surgery
+
+              through antiseptic techniques in the nineteenth century.
+
+            </p>
+
+            <p class="why">
+
+              <strong>Why read it:</strong> It is a history of an idea that
+
+              seems obvious today but was once resisted by the medical
+
+              establishment. A fascinating account of how science changes
+
+              professional practice.
+
+            </p>
+
+          </div>
+
+        </article>
+
+      </section>
+
+      <aside class="closing">
+
+        <h2>A reading category worth exploring</h2>
+
+        <p>
+
+          There is a wonderful tradition of books that give a
+
+          <em>biography</em> to something that isn't a person.
+
+        </p>
+
+        <ul>
+
+          <li>A biography of a disease.</li>
+
+          <li>A biography of the gene.</li>
+
+          <li>A history of autism as an idea and a social phenomenon.</li>
+
+          <li>A history of information.</li>
+
+          <li>A history of the shipping container.</li>
+
+          <li>A history of the atomic bomb.</li>
+
+        </ul>
+
+        <p>
+
+          I particularly like this approach to nonfiction because it gives you a
+
+          framework for understanding the world, rather than simply adding
+
+          another collection of interesting facts to our memory.
+
+        </p>
+
+      </aside>
+
+        <footer>
+
+            <p>
+
+            This reading list is part of a series of curated reading shelves on
+
+            different topics. You can find more at
+
+            <a href="https\://jeeves1618.github.io/Learnings/myreads.html">my reads</a>.
+
+            </p>
+
+    </main>
+
+  </body>
+
+</html>
